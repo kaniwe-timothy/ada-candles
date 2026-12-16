@@ -30,13 +30,20 @@ window.SITE = {
   },
 
   /* ---- OFFERS AND NEWS (the posters at the top of the page) ----
-     Add, remove or reorder freely. Newest first.
+     Newest first. Add, remove or reorder freely.
+     img:    the photo (or your own finished poster, e.g. "images/offers/easter.jpg")
+     poster: optional words written on top of the photo. Leave it out if your
+             picture already has its own text.
      button: true shows an "Ask on WhatsApp" button under the poster. */
   offers: [
-    { img: "images/offers/christmas-offer.svg", title: "Christmas offer: 15% off", text: "All fragrance oils and starter kits, 1 to 31 December.", button: true },
-    { img: "images/offers/merry-christmas.svg", title: "Merry Christmas", text: "Thank you for making candles with us this year." },
-    { img: "images/offers/candle-class.svg", title: "Candle-making class", text: "Saturdays at 10 am in Room B18. All materials included.", button: true },
-    { img: "images/offers/eid-mubarak.svg", title: "Eid Mubarak", text: "Wishing you and your family peace, joy and light." }
+    { img: photo(6333008), title: "Christmas offer: 15% off", text: "All fragrance oils and starter kits, 1 to 31 December.", button: true,
+      poster: { top: "Christmas offer", big: "15% OFF", line: "All fragrance oils and starter kits", small: "1 to 31 December · Order on WhatsApp", color: "#f4b740" } },
+    { img: photo(10637819), title: "Merry Christmas", text: "Thank you for making candles with us this year.",
+      poster: { top: "From all of us at ADA Candles", big: "Merry Christmas", line: "and a bright New Year", small: "Thank you for making candles with us", color: "#ffd36b" } },
+    { img: photo(34241287), title: "Candle-making class", text: "Saturdays at 10 am in Room B18. All materials included.", button: true,
+      poster: { top: "New class", big: "Learn to make candles", line: "Saturdays · 10 am · Room B18", small: "All materials included · Book on WhatsApp", color: "#ff7ab8" } },
+    { img: photo(2233399), title: "Eid Mubarak", text: "Wishing you and your family peace, joy and light.",
+      poster: { top: "ADA Candles wishes you", big: "Eid Mubarak", line: "Peace, joy and light", small: "to you and your family", color: "#f4b740" } }
   ],
 
   /* ---- PRODUCTS ----
@@ -73,18 +80,22 @@ window.SITE = {
     { id:"s1", cat:"kit",  name:"Beginner soy candle kit",         unit:"Kit",    price:120000, desc:"2 kg soy wax, 20 wicks, two fragrance oils, dye chips, thermometer and pitcher. Bring your own containers.", tag:"Gift idea", img: photo(6831672) }
   ],
 
+  /* fee: a number (5000), or words ("UGX 5,000 – 20,000"), or 0 for free */
   delivery: [
     { name:"Pickup at our shop", note:"ESERI Complex, Room B18, Ntinda", fee:0 },
-    { name:"Central Kampala",    note:"Delivered by boda the same or next day", fee:5000 },
-    { name:"Greater Kampala",    note:"Kira, Najjera, Kyanja, Makindye, Nansana and nearby", fee:10000 },
-    { name:"Upcountry",          note:"Sent by bus parcel, usually 1 to 3 days", fee:20000 }
+    { name:"Central Kampala",    note:"Delivered by boda the same or next day", fee:"UGX 5,000 – 20,000" },
+    { name:"Greater Kampala",    note:"Kira, Najjera, Kyanja, Makindye, Nansana and nearby", fee:"UGX 10,000 – 35,000" },
+    { name:"Upcountry",          note:"Sent by bus parcel, usually 1 to 3 days", fee:"UGX 20,000 – 100,000" },
+    { name:"Worldwide",          note:"We also deliver worldwide. Ask us for a quote on WhatsApp.", fee:"Ask us" }
   ],
+  deliveryNote: "Delivery prices are not fixed. They change according to the distance of the client.",
 
   faq: [
     ["How do I order?", "Tap any product. WhatsApp opens with the product, pack size and price already written. Press send and we confirm stock, delivery and payment with you."],
     ["Where are you?", "ESERI Complex, Ntinda, Kampala, Room No B18. You can pick up your order there."],
     ["Do I need an account?", "No. There is no sign-up and no cart. Just message us on WhatsApp, call or email."],
     ["Can I order several products at once?", "Yes. Send one product, then add the rest in the same WhatsApp chat, or list everything you need in one message."],
+    ["Do you deliver outside Uganda?", "Yes, we deliver worldwide. Send us your address on WhatsApp and we will give you the delivery price."],
     ["How do I pay?", "MTN Mobile Money, Airtel Money, or cash on delivery in and around Kampala. We send payment details when we confirm your order."],
     ["Do you sell jars and tins?", "No. We sell what goes into a candle: wax, wicks, fragrance, dye, additives and tools. Bring your own containers or moulds."],
     ["How much wax do I need?", "Roughly 0.86 g of soy wax for every ml your container holds, plus about 5% for spills. Tell us your container size and how many candles and we will work it out with you."]
