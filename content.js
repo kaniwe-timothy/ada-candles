@@ -12,7 +12,7 @@ window.SITE = {
   shop: {
     name: "ADA Candles",
     whatsapp: "256700140006",          // digits only, with 256
-    phone: "+256 762 553061",
+    phone: "+256 762 553061",          // calls only, not on WhatsApp
     email: "adacandles800@gmail.com",
     address: "ESERI Complex, Room B18, Ntinda, Kampala"
   },
