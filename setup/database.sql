@@ -59,7 +59,7 @@ create policy "Staff delete images" on storage.objects for delete to authenticat
 insert into public.offers (title, text, img, button, sort) select * from (values
   ('Christmas offer: 15% off', 'All fragrance oils and starter kits, 1 to 31 December.', 'https://images.pexels.com/photos/6333008/pexels-photo-6333008.jpeg?auto=compress&cs=tinysrgb&w=800', true, 0),
   ('Merry Christmas', 'Thank you for making candles with us this year.', 'https://images.pexels.com/photos/10637819/pexels-photo-10637819.jpeg?auto=compress&cs=tinysrgb&w=800', false, 1),
-  ('Free candle classes', 'Candle making, scents and anything about candles. Any day, any time. Book on WhatsApp and we will give you your day and time.', 'https://images.pexels.com/photos/34241287/pexels-photo-34241287.jpeg?auto=compress&cs=tinysrgb&w=800', true, 2),
+  ('Candle-making classes', 'Candle making, scents and anything about candles, any day, any time. Ask on WhatsApp for the price, and we will give you a day and time to come.', 'https://images.pexels.com/photos/34241287/pexels-photo-34241287.jpeg?auto=compress&cs=tinysrgb&w=800', true, 2),
   ('Eid Mubarak', 'Wishing you and your family peace, joy and light.', 'https://images.pexels.com/photos/2233399/pexels-photo-2233399.jpeg?auto=compress&cs=tinysrgb&w=800', false, 3)
 ) as v where not exists (select 1 from public.offers);
 
