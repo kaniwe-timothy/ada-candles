@@ -98,7 +98,7 @@ window.SITE = {
     ["Do I need an account?", "No. There is no sign-up and no cart. Just message us on WhatsApp, call or email."],
     ["Can I order several products at once?", "Yes. Send one product, then add the rest in the same WhatsApp chat, or list everything you need in one message."],
     ["Do you deliver outside Uganda?", "Yes, we deliver worldwide. Send us your address on WhatsApp and we will give you the delivery price."],
-    ["Do you run classes?", "Yes. We teach candle making, scents and anything about candles, on any day and at any time. Classes are paid. Ask us on WhatsApp first: we will tell you the price and give you a day and time to come for your class."],
+    ["Do you run classes?", "Yes. Our classes are not free: there is a fee. We teach candle making, scents and anything about candles, on any day and at any time. Ask us on WhatsApp first: we will tell you the fee and give you a day and time to come for your class."],
     ["How do I pay?", "MTN Mobile Money, Airtel Money, or cash on delivery in and around Kampala. We send payment details when we confirm your order."],
     ["Do you sell jars and tins?", "No. We sell what goes into a candle: wax, wicks, fragrance, dye, additives and tools. Bring your own containers or moulds."],
     ["How much wax do I need?", "Roughly 0.86 g of soy wax for every ml your container holds, plus about 5% for spills. Tell us your container size and how many candles and we will work it out with you."]
