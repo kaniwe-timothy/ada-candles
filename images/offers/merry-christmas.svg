@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#1d6b4f"/><stop offset="1" stop-color="#0b2f23"/></radialGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd36b" stop-opacity=".8"/><stop offset="1" stop-color="#ffd36b" stop-opacity="0"/></radialGradient>
+    <linearGradient id="wax" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#ffe1ec"/><stop offset="1" stop-color="#f6b8cf"/></linearGradient>
+    <linearGradient id="fl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff7a1a"/><stop offset=".6" stop-color="#ffc23d"/><stop offset="1" stop-color="#fff3b0"/></linearGradient>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#bg)"/>
+  <g fill="#f4b740">
+    <path d="M140 160l10 26 28 2-22 18 8 27-24-15-24 15 8-27-22-18 28-2z"/>
+    <path d="M930 230l8 20 22 2-17 14 6 21-19-12-19 12 6-21-17-14 22-2z"/>
+    <path d="M880 1080l8 20 22 2-17 14 6 21-19-12-19 12 6-21-17-14 22-2z"/>
+    <path d="M170 1000l7 18 20 1-15 13 5 19-17-11-17 11 5-19-15-13 20-1z"/>
+  </g>
+  <circle cx="540" cy="560" r="300" fill="none" stroke="#2f8f63" stroke-width="70"/>
+  <g fill="#3fae77"><circle cx="300" cy="420" r="30"/><circle cx="780" cy="420" r="30"/><circle cx="260" cy="620" r="30"/><circle cx="820" cy="640" r="30"/><circle cx="420" cy="830" r="28"/><circle cx="660" cy="830" r="28"/><circle cx="540" cy="262" r="28"/></g>
+  <g fill="#e0245e"><circle cx="350" cy="350" r="16"/><circle cx="740" cy="360" r="16"/><circle cx="252" cy="540" r="16"/><circle cx="840" cy="560" r="16"/><circle cx="330" cy="760" r="16"/><circle cx="760" cy="760" r="16"/></g>
+  <path d="M500 840 l-70 90 l60 -10 l20 50 l30 -110z M580 840 l70 90 l-60 -10 l-20 50 l-30 -110z" fill="#d50273"/>
+  <circle cx="540" cy="845" r="34" fill="#ff4f9a"/>
+  <circle cx="540" cy="540" r="200" fill="url(#glow)"/>
+  <rect x="480" y="520" width="120" height="210" rx="14" fill="url(#wax)"/>
+  <path d="M480 550 q20 24 40 0 t40 0 t40 0 v-16 h-120z" fill="#ff7ab8"/>
+  <line x1="540" y1="520" x2="540" y2="494" stroke="#3a0f26" stroke-width="5"/>
+  <path d="M540 410c28 32 30 60 0 84c-30-24-28-52 0-84z" fill="url(#fl)"/>
+  <text x="540" y="1080" text-anchor="middle" fill="#fff" font-size="98" font-weight="800">Merry Christmas</text>
+  <text x="540" y="1160" text-anchor="middle" fill="#ffd36b" font-size="50" font-weight="600">and a bright New Year</text>
+  <text x="540" y="1250" text-anchor="middle" fill="#cfeedd" font-size="36">Thank you for making candles with us this year.</text>
+  <text x="540" y="1305" text-anchor="middle" fill="#ff9ac6" font-size="38" font-weight="700">ADA Candles</text>
+</svg>
