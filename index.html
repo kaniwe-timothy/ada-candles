@@ -340,7 +340,7 @@ if (!O.length) $("#offers").hidden = true;
 $("#track").innerHTML = O.map((o, i) => `<article class="offer">
   <button class="pic" data-o="${i}" aria-label="View poster: ${esc(o.title)}">${pic(o)}</button>
   <div><h3>${esc(o.title)}</h3>${o.text ? `<p>${esc(o.text)}</p>` : ""}
-  ${o.button ? `<a class="btn wa" href="${wa(`Hello ${SHOP.name}, I saw your post "${o.title}". Please tell me more.`)}" target="_blank" rel="noopener">${WA} Ask on WhatsApp</a>` : ""}</div>
+  ${o.button ? `<a class="btn wa" href="${wa(o.ask || `Hello ${SHOP.name}, I saw your post "${o.title}". Please tell me more.`)}" target="_blank" rel="noopener">${WA} Ask on WhatsApp</a>` : ""}</div>
 </article>`).join("");
 const step = d => { const t = $("#track"), c = t.querySelector(".offer"); t.scrollBy({left: d * ((c ? c.offsetWidth : 260) + 16), behavior: "smooth"}); };
 $("#prev").onclick = () => step(-1); $("#next").onclick = () => step(1);
@@ -398,7 +398,7 @@ function poster(i) {
   const o = O[i];
   sh.className = "sheet poster";
   sh.innerHTML = `<button class="x" id="close" aria-label="Close">×</button><div class="pic" id="mt">${pic(o)}</div>
-    <div class="in"><h3>${esc(o.title)}</h3>${o.text ? `<p class="muted">${esc(o.text)}</p>` : ""}<a class="btn wa" href="${wa(`Hello ${SHOP.name}, I saw your post "${o.title}". Please tell me more.`)}" target="_blank" rel="noopener">${WA} Ask on WhatsApp</a></div>`;
+    <div class="in"><h3>${esc(o.title)}</h3>${o.text ? `<p class="muted">${esc(o.text)}</p>` : ""}<a class="btn wa" href="${wa(o.ask || `Hello ${SHOP.name}, I saw your post "${o.title}". Please tell me more.`)}" target="_blank" rel="noopener">${WA} Ask on WhatsApp</a></div>`;
   show();
 }
 

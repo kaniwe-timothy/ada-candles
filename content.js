@@ -34,14 +34,16 @@ window.SITE = {
      img:    the photo (or your own finished poster, e.g. "images/offers/easter.jpg")
      poster: optional words written on top of the photo. Leave it out if your
              picture already has its own text.
-     button: true shows an "Ask on WhatsApp" button under the poster. */
+     button: true shows an "Ask on WhatsApp" button under the poster.
+     ask:    optional WhatsApp message the button sends (otherwise a general one). */
   offers: [
     { img: photo(6333008), title: "Christmas offer: 15% off", text: "All fragrance oils and starter kits, 1 to 31 December.", button: true,
       poster: { top: "Christmas offer", big: "15% OFF", line: "All fragrance oils and starter kits", small: "1 to 31 December · Order on WhatsApp", color: "#f4b740" } },
     { img: photo(10637819), title: "Merry Christmas", text: "Thank you for making candles with us this year.",
       poster: { top: "From all of us at ADA Candles", big: "Merry Christmas", line: "and a bright New Year", small: "Thank you for making candles with us", color: "#ffd36b" } },
-    { img: photo(34241287), title: "Candle-making class", text: "Saturdays at 10 am in Room B18. All materials included.", button: true,
-      poster: { top: "New class", big: "Learn to make candles", line: "Saturdays · 10 am · Room B18", small: "All materials included · Book on WhatsApp", color: "#ff7ab8" } },
+    { img: photo(34241287), title: "Book a class", text: "Candle making, scents and anything about candles. Tap WhatsApp for details and to choose your day.", button: true,
+      ask: "Hello ADA Candles, I would like to book a class (candle making, scents or other candle topics). Please send me the details and the days available.",
+      poster: { top: "Classes", big: "Book your candle class", line: "Candle making, scents and more", small: "You choose the day · Tap WhatsApp for details", color: "#ff7ab8" } },
     { img: photo(2233399), title: "Eid Mubarak", text: "Wishing you and your family peace, joy and light.",
       poster: { top: "ADA Candles wishes you", big: "Eid Mubarak", line: "Peace, joy and light", small: "to you and your family", color: "#f4b740" } }
   ],
@@ -96,6 +98,7 @@ window.SITE = {
     ["Do I need an account?", "No. There is no sign-up and no cart. Just message us on WhatsApp, call or email."],
     ["Can I order several products at once?", "Yes. Send one product, then add the rest in the same WhatsApp chat, or list everything you need in one message."],
     ["Do you deliver outside Uganda?", "Yes, we deliver worldwide. Send us your address on WhatsApp and we will give you the delivery price."],
+    ["Do you run classes?", "Yes. We run classes in candle making, scents and anything about candles. Message us on WhatsApp for details and to choose a day that suits you."],
     ["How do I pay?", "MTN Mobile Money, Airtel Money, or cash on delivery in and around Kampala. We send payment details when we confirm your order."],
     ["Do you sell jars and tins?", "No. We sell what goes into a candle: wax, wicks, fragrance, dye, additives and tools. Bring your own containers or moulds."],
     ["How much wax do I need?", "Roughly 0.86 g of soy wax for every ml your container holds, plus about 5% for spills. Tell us your container size and how many candles and we will work it out with you."]
