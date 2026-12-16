@@ -292,7 +292,7 @@ footer a{color:#fff}
 
 <div class="modal" id="modal"><div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="mt"></div></div>
 
-<script src="content.js"></script>
+<script>/* always load the newest content.js, so edits show straight away */document.write('<script src="content.js?t=' + Date.now() + '"><\/script>');</script>
 <script>
 {
 const S = window.SITE, SHOP = S.shop;
